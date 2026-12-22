@@ -1,0 +1,9 @@
+#!/usr/bin/env bash
+set -euo pipefail
+ROOT="$HOME/netseal"
+CMD="${1:-help}"
+case "$CMD" in
+  probe) "$ROOT/core/leak_probe.sh" "${@:2}" ;;
+  diff)  python3 "$ROOT/core/drift_diff.py" "${@:2}" ;;
+  *)     echo "Usage: netseal {probe|diff}" ;;
+esac
