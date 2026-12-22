@@ -50,3 +50,4 @@ with open(out_file, "w", encoding="utf-8") as f:
     json.dump(payload, f, indent=2, sort_keys=True)
     f.write("\n")
 print(out_file)
+PY
