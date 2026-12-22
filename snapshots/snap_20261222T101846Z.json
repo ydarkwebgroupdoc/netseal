@@ -1,0 +1,24 @@
+{
+  "default_routes": [
+    {
+      "dev": "eth0",
+      "dst": "default",
+      "gateway": "172.25.128.1"
+    }
+  ],
+  "dns": {
+    "resolv_conf_raw": "nameserver 1.1.1.1 nameserver 9.9.9.9"
+  },
+  "egress": {
+    "ipv4": "104.28.240.45",
+    "ipv6": null,
+    "ipv6_leaked": false
+  },
+  "interfaces": [
+    "lo",
+    "eth0"
+  ],
+  "schema": "netseal.snapshot.v1",
+  "sha256": "b7b6b95a533c0b53a7940d3682adda29aff75f16abee76ba05fd0a04a1bfc380",
+  "timestamp_utc": "20261222T101846Z"
+}
